@@ -1,0 +1,426 @@
+:root {
+  --pink: #f8d7da;
+  --matcha: #b7c68b;
+  --dark-matcha: #8a9a5b;
+  --text-color: #4a4a4a;
+  --white: #ffffff;
+  --bg-soft: #fcfaf7;
+  --bg-gradient: linear-gradient(135deg, #fff5f6 0%, #fcfaf7 50%, #f2f5e9 100%);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-color);
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  background-color: transparent;
+  min-height: 100vh;
+}
+
+.section {
+  padding: 60px 20px;
+  position: relative;
+}
+
+.hero-section {
+  padding: 0 0 60px 0;
+}
+
+.hero-img-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  display: block;
+  mask-image: linear-gradient(to bottom, black 60%, transparent 95%), 
+              radial-gradient(circle at center, black 50%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 60%, transparent 95%), 
+                      radial-gradient(circle at center, black 50%, transparent 100%);
+  mask-composite: intersect;
+  -webkit-mask-composite: source-in;
+}
+
+.names {
+  font-family: 'Great Vibes', cursive;
+  font-size: 4.5rem;
+  margin: -60px 0 10px;
+  color: var(--dark-matcha);
+  position: relative;
+  z-index: 2;
+}
+
+.date-top {
+  font-size: 1.2rem;
+  letter-spacing: 6px;
+  color: var(--matcha);
+  text-transform: uppercase;
+  font-weight: 300;
+  margin-top: 20px;
+}
+
+.welcome-text {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3.5rem;
+  color: var(--dark-matcha);
+  margin-bottom: 20px;
+}
+
+.main-description {
+  line-height: 2;
+  font-size: 1.3rem;
+  padding: 0 30px;
+  font-weight: 400;
+  color: var(--dark-matcha);
+}
+
+/* Calendar Styles */
+.calendar-container {
+  background-color: rgba(255, 255, 255, 0.4);
+  border: 1px solid var(--pink);
+  padding: 40px 20px;
+  border-radius: 100px 100px 0 0;
+  margin: 0 20px;
+  backdrop-filter: blur(5px);
+}
+
+.calendar-month {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  font-size: 1.5rem;
+  letter-spacing: 3px;
+  margin-bottom: 30px;
+  color: var(--dark-matcha);
+  text-transform: uppercase;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+.calendar-day-name {
+  font-size: 0.7rem;
+  color: var(--matcha);
+  margin-bottom: 10px;
+}
+
+.calendar-day {
+  padding: 12px 0;
+  font-size: 0.9rem;
+  position: relative;
+  color: #888;
+}
+
+.heart-date {
+  color: var(--dark-matcha);
+  font-weight: bold;
+}
+
+.heart-date::after {
+  content: '❤';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3rem;
+  color: var(--pink);
+  opacity: 0.8;
+  z-index: -1;
+}
+
+/* Location Styles */
+.location-card {
+  margin: 0 20px;
+  padding: 40px 20px;
+  border: 1px solid var(--pink);
+  border-radius: 0 0 100px 100px;
+  background-color: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(5px);
+}
+
+.location-name {
+  font-size: 1.3rem;
+  color: var(--dark-matcha);
+  margin-bottom: 5px;
+}
+
+.location-address {
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 25px;
+  font-style: italic;
+}
+
+.location-img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+/* Timeline Styles */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+  padding: 20px;
+}
+
+.timeline-card {
+  border: 1px solid var(--dark-matcha);
+  border-radius: 30px;
+  padding: 30px;
+  width: 100%;
+  max-width: 450px;
+  box-sizing: border-box;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.timeline-time {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3.5rem;
+  color: var(--dark-matcha);
+  margin-bottom: 10px;
+  display: block;
+}
+
+.timeline-event {
+  font-size: 1.8rem;
+  color: var(--text-color);
+  margin-bottom: 10px;
+  display: block;
+}
+
+.timeline-desc {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.4;
+  font-style: italic;
+}
+
+/* Location */
+.location-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* Timer Section Styles */
+.timer-section {
+  border: 2px solid var(--pink);
+  padding: 40px 20px;
+  margin: 40px 20px;
+  position: relative;
+  border-radius: 50px 5px 50px 5px;
+}
+
+.timer-section::before {
+  content: '♥';
+  position: absolute;
+  top: -15px;
+  left: 20px;
+  background: transparent;
+  padding: 0 10px;
+  color: var(--matcha);
+  font-size: 1.5rem;
+}
+
+.timer-section::after {
+  content: '♥';
+  position: absolute;
+  bottom: -15px;
+  right: 20px;
+  background: transparent;
+  padding: 0 10px;
+  color: var(--matcha);
+  font-size: 1.5rem;
+}
+
+.timer-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 300;
+  font-size: 2.5rem;
+  letter-spacing: 5px;
+  color: var(--dark-matcha);
+  text-transform: uppercase;
+  margin-bottom: 40px;
+  line-height: 1.2;
+}
+
+.timer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.timer-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 70px;
+}
+
+.timer-circle {
+  width: 85px;
+  height: 85px;
+  border: 1px solid var(--matcha);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5px;
+  background-color: rgba(183, 198, 139, 0.05);
+}
+
+.timer-value {
+  font-size: 1.5rem;
+  font-weight: 300;
+  color: var(--dark-matcha);
+  line-height: 1;
+}
+
+.timer-label {
+  font-size: 0.7rem;
+  color: #888;
+  text-transform: lowercase;
+}
+
+.ring-icon {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  display: block;
+}
+
+/* Wishes Section Styles */
+.wishes-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  align-items: center;
+}
+
+.wish-card {
+  background-color: var(--matcha);
+  color: var(--white);
+  padding: 40px 30px 30px 50px;
+  border-radius: 25px;
+  position: relative;
+  text-align: left;
+  width: 100%;
+  box-sizing: border-box;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+}
+
+.wish-card::before {
+  content: '✿';
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: var(--pink);
+  font-size: 1.8rem;
+  opacity: 0.9;
+}
+
+.wish-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 400;
+}
+
+.wishes-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: 4rem;
+  color: var(--dark-matcha);
+  margin-bottom: 30px;
+}
+
+.color-dots {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.dot {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.dot.pink { background-color: #e5b7b7; }
+.dot.cream { background-color: #f5f5dc; }
+.dot.beige { background-color: #d2b48c; }
+.dot.matcha-light { background-color: #c5d1a1; }
+.dot.blue-light { background-color: #c6d8e2; }
+
+/* Media Queries for Mobile */
+@media (max-width: 480px) {
+  .names {
+    font-size: 3rem;
+    margin: -20px 0 10px;
+  }
+
+  .welcome-text {
+    font-size: 2.8rem;
+  }
+
+  .wishes-title {
+    font-size: 3rem;
+  }
+
+  .timer {
+    gap: 8px;
+  }
+
+  .timer-circle {
+    width: 70px;
+    height: 70px;
+  }
+
+  .timer-value {
+    font-size: 1.2rem;
+  }
+
+  .timer-label {
+    font-size: 0.6rem;
+  }
+
+  .timer-title {
+    font-size: 1.8rem;
+    letter-spacing: 3px;
+  }
+
+  .footer-signature {
+    font-size: 2.5rem;
+  }
+}
+
+.footer-text {
+  padding: 60px 20px 80px;
+  color: var(--dark-matcha);
+}
+
+.footer-signature {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3.5rem;
+  margin: 0;
+  line-height: 1.2;
+}
